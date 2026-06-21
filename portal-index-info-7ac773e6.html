@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>斗球 · 专题介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f5f3ee;
+            font-family: 'Georgia', 'Noto Serif SC', serif;
+            color: #29241e;
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        /* 深色头图 */
+        .hero {
+            background: linear-gradient(145deg, #0d0b09 0%, #1d1814 100%);
+            padding: 4rem 2rem 3rem;
+            text-align: center;
+            color: #ede6d9;
+            border-bottom: 1px solid #37302a;
+            position: relative;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: #ad8b5c;
+            opacity: 0.5;
+        }
+
+        .hero h1 {
+            font-size: 3.2rem;
+            font-weight: 300;
+            letter-spacing: 0.06em;
+            word-spacing: 0.2rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero h1 i {
+            font-style: normal;
+            background: #ad8b5c;
+            color: #1d1814;
+            padding: 0 0.5rem;
+            display: inline-block;
+            transform: skewX(-8deg);
+        }
+
+        .hero .subhead {
+            font-size: 1.1rem;
+            letter-spacing: 0.15em;
+            color: #b8a78b;
+            border-top: 1px solid #4d4035;
+            display: inline-block;
+            padding-top: 1rem;
+            margin-top: 0.5rem;
+            font-style: italic;
+        }
+
+        /* 浅色正文区 */
+        .content-wrap {
+            max-width: 780px;
+            margin: 0 auto;
+            padding: 3.2rem 1.8rem;
+        }
+
+        .intro-block {
+            background: #fcfaf7;
+            padding: 2.4rem 2.8rem;
+            border-radius: 20px 8px 20px 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.02), 0 1px 3px rgba(0,0,0,0.04);
+            margin-bottom: 2.8rem;
+        }
+
+        .intro-block h2 {
+            font-size: 1.7rem;
+            font-weight: 400;
+            border-left: 3px solid #ad8b5c;
+            padding-left: 1rem;
+            margin-bottom: 1.2rem;
+            color: #2f281f;
+        }
+
+        .intro-block p {
+            margin-bottom: 1.6rem;
+            text-align: justify;
+        }
+
+        .intro-block p:last-child {
+            margin-bottom: 0;
+        }
+
+        .emphasis-link {
+            color: #8a6a3b;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dashed #b89b70;
+            transition: border 0.25s, color 0.2s;
+            padding: 0 0.1rem;
+        }
+
+        .emphasis-link:hover {
+            color: #3f2e19;
+            border-bottom: 1px solid #3f2e19;
+        }
+
+        .stat-note {
+            background: #f0ebe0;
+            padding: 1.2rem 1.8rem;
+            border-radius: 30px 6px 30px 6px;
+            margin: 2rem 0 1.2rem;
+            font-size: 0.93rem;
+            color: #3b3226;
+            display: inline-block;
+        }
+
+        .faq-mini {
+            margin-top: 2.5rem;
+            padding: 1.2rem 1.8rem;
+            background: #efebe4;
+            border-radius: 6px 20px 6px 20px;
+        }
+
+        .faq-mini summary {
+            cursor: pointer;
+            font-weight: 500;
+            color: #4b3e2e;
+            padding: 0.4rem 0;
+            outline: none;
+        }
+
+        .faq-mini details {
+            margin-bottom: 0.6rem;
+        }
+
+        .faq-mini details p {
+            margin: 0.6rem 0 0.2rem 1.2rem;
+            font-size: 0.95rem;
+            color: #4c443b;
+        }
+
+        .footer-hint {
+            text-align: center;
+            padding: 2.8rem 1rem 2.2rem;
+            font-size: 0.95rem;
+            border-top: 1px solid #dbd2c2;
+            margin-top: 2.2rem;
+            color: #706551;
+        }
+
+        .footer-hint a {
+            color: #8a6a3b;
+            text-decoration: none;
+            border-bottom: 1px dotted #b89b70;
+        }
+
+        .footer-hint a:hover {
+            color: #3d2e1b;
+            border-bottom: 1px solid #3d2e1b;
+        }
+
+        /* 响应式细节 */
+        @media (max-width: 640px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .hero {
+                padding: 2.8rem 1rem 2.2rem;
+            }
+            .intro-block {
+                padding: 1.6rem 1.5rem;
+            }
+            .content-wrap {
+                padding: 2rem 1rem;
+            }
+            .intro-block h2 {
+                font-size: 1.4rem;
+            }
+        }
+
+        @media (max-width: 440px) {
+            .hero h1 {
+                font-size: 1.8rem;
+                letter-spacing: 0.02em;
+            }
+            .hero .subhead {
+                font-size: 0.95rem;
+            }
+            .intro-block {
+                padding: 1.2rem 1rem;
+                border-radius: 12px 4px 12px 4px;
+            }
+            .stat-note {
+                font-size: 0.85rem;
+                padding: 0.8rem 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 深色头图 -->
+    <header class="hero">
+        <h1>· 斗球 · <i>入口</i></h1>
+        <div class="subhead">稳定 · 简明 · 知识型门户</div>
+    </header>
+
+    <!-- 浅色正文区 -->
+    <div class="content-wrap">
+
+        <!-- 背景说明 -->
+        <section class="intro-block">
+            <h2>一、从门户说起</h2>
+            <p>
+                在信息流动日渐庞杂的当下，一个清晰、稳定的入口往往比内容本身更难定义。所谓门户，不是堆叠链接的页面，而是让访客在第一步就能准确理解方向的指引。<a href="https://portal-index-douqiu.com" class="emphasis-link">斗球</a>所承载的正是这类逻辑——它不是某个孤立功能的开关，而是一套经过梳理的索引结构，帮助使用者快速定位真正需要的信息层级。从结构上看，它更接近一本数字时代的工具书，目录明晰，章节有序。
+            </p>
+            <p>
+                许多索引类站点的问题在于过度设计或过度承诺，反而模糊了核心功能。而一个好的入口应当保持克制：只提供通路，不干扰判断。这也是我们重新审视斗球页面时所坚持的原则——把选择权交还给访客，而非用弹窗或横幅引导视线。
+            </p>
+        </section>
+
+        <!-- 三段自然介绍：稳定与场景 -->
+        <section class="intro-block">
+            <h2>二、稳定的价值</h2>
+            <p>
+                对于经常需要使用特定分类工具的访问者而言，链接的可用性与响应速度是基础体验的基石。斗球页面在资源整合上采取了相对静态的架构，减少不必要的动态重定向，尽可能降低加载过程中的不确定性。你在此处看到的链接，均经过后端映射与可用性校验，避免出现死链或过期跳转。
+            </p>
+            <p>
+                同时，页面布局以信息层级为优先：主索引区、辅助说明、常见疑问摘要。每一部分都有其明确的定位，不为了美观而牺牲可读性。例如下方的 FAQ 摘要就是直接从常见问题中提炼而来，帮助新访客在无须滚动全文的情况下快速建立认知。
+            </p>
+
+            <!-- FAQ 摘要 -->
+            <div class="faq-mini">
+                <details>
+                    <summary>❓ 斗球页面主要提供什么？</summary>
+                    <p>该页面是一个索引门户，集中展示经过整理的分类链接和专题入口，适合需要快速定位特定方向信息的用户。</p>
+                </details>
+                <details>
+                    <summary>❓ 链接是否长期有效？</summary>
+                    <p>页面维护过程中会定期检查链接状态，移除失效条目，并补充新资源。但建议使用者自行留意变更日期。</p>
+                </details>
+                <details>
+                    <summary>❓ 为何页面设计偏简洁？</summary>
+                    <p>减少视觉干扰有助于提升查找效率。同时简洁的布局也便于在不同设备上获得一致的浏览体验。</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- 第三段：场景与提示 -->
+        <section class="intro-block">
+            <h2>三、场景与边界</h2>
+            <p>
+                无论是日常快速查阅，还是作为研究路径的起点，一个可靠的索引页都能节省大量筛选时间。斗球的设计初衷并非替代搜索引擎，而是提供一个经过初步过滤的站内导航。你可以把它理解为一棵知识树的枝干——每一条分支都指向更具体的叶子节点。
+            </p>
+            <p>
+                在使用过程中，请留意页面的更新说明与分类标签。部分链接可能指向外部独立站点，其内容与维护均不受本页控制。保持对信息来源的审慎判断，是信息时代每一位浏览者都应具备的习惯。
+            </p>
+            <div class="stat-note">
+                ↳ 累计索引条目保持动态更新，当前版本以稳定访问为主。
+            </div>
+        </section>
+
+        <!-- 页尾访问提示（自然嵌入） -->
+        <div class="footer-hint">
+            <p>若你正在寻找一个结构清晰、加载克制的索引起点，不妨将 <a href="https://portal-index-douqiu.com">斗球</a> 作为你的固定锚点。这里没有花哨的转场动画，也没有冗余的弹窗推荐——只有经过整理的路径，等待被使用。</p>
+            <p style="margin-top: 0.6rem; font-style: italic; color: #8a7f6c;">—— 杂志式索引页 · 独立维护</p>
+        </div>
+
+    </div>
+
+    <!-- 无额外脚本，纯静态 -->
+</body>
+</html>
